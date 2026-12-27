@@ -7,7 +7,7 @@
 [![WHATSAPP](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/GHuODase2SrIhBBumR7Ozk)
 [![TELEGRAM](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+RtCincvKplMwYmEx)
 
-!ESTIBr GitHub stats](https://github-readme-stats.vercel.app/api?username=ESTIBr&show_icons=true&theme=tokyonight)
+[!ESTIBr GitHub stats](https://github-readme-stats.vercel.app/api?username=ESTIBr&show_icons=true&theme=tokyonight)
 
 ## Linguagens 
 
